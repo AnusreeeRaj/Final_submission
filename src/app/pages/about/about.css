@@ -1,0 +1,110 @@
+/* About Page Custom Styles */
+
+/* Section spacing */
+.about, .cta {
+  padding: 90px 0;
+  scroll-margin-top: 80px; /* for anchor links */
+}
+
+/* Headings */
+.about h1, .about h2, .about h3 {
+  color: #ff6b6b; /* Coral accent */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 20px;
+}
+
+.about h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.about h3 {
+  font-size: 1.5rem;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+.about p, .about li {
+  color: #2c3e50; /* Dark slate for better readability */
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Image Styling */
+.about img {
+  max-width: 100%;
+  border-radius: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+}
+
+/* List styling */
+.about ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.about ul li {
+  position: relative;
+  padding-left: 30px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.about ul li::before {
+  content: '➤'; /* New arrow icon */
+  position: absolute;
+  left: 0;
+  color: #ff6b6b; /* Coral arrow */
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+/* CTA Section */
+.cta {
+  background: linear-gradient(90deg, #ff6b6b, #f06595);
+  color: #fff;
+  text-align: center;
+}
+
+.cta .btn-light {
+  background-color: #fff;
+  color: #ff6b6b;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cta .btn-light:hover {
+  background-color: #ffe6e6;
+  color: #ff3b3b;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255,107,107,0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .about .row {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .about img {
+    margin-bottom: 25px;
+  }
+
+  .about h1 {
+    font-size: 2.2rem;
+  }
+
+  .about h3 {
+    font-size: 1.3rem;
+  }
+}

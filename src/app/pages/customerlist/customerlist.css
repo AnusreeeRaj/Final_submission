@@ -1,0 +1,52 @@
+/* Wrapper to align with navbar width */
+.table-container {
+  max-width: 1200px;          /* same width as navbar */
+  margin: 20px auto;          /* center horizontally */
+  padding: 0 16px;            /* side padding like navbar */
+}
+
+/* Table base */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+}
+
+/* Table header */
+thead {
+  background-color: #2c3e50;  /* same navbar color */
+  color: #ffffff;
+}
+
+thead th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+/* Table body */
+tbody td {
+  padding: 10px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Zebra rows */
+tbody tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #e9f2ff;
+}
+
+/* Remove default borders */
+table,
+th,
+td {
+  border: none;
+}

@@ -1,0 +1,29 @@
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Username</th>
+      <th>Email</th>
+      <!-- <th>Address</th> -->
+      <th>Phone</th>
+      <th>Website</th>
+      <!-- <th>Company</th> -->
+    </tr>
+  </thead>
+
+  <tbody>
+    @for (item of customers; track item.id) {
+      <tr>
+        <td>{{ item.id }}</td>
+        <td>{{ item.name }}</td>
+        <td>{{ item.username }}</td>
+        <td>{{ item.email }}</td>
+        <!-- <td>{{ item.address }}</td> -->
+        <td>{{ item.phone }}</td>
+        <td>{{ item.website }}</td>
+        <!-- <td>{{ item.company}}</td> -->
+      </tr>
+    }
+  </tbody>
+</table>
